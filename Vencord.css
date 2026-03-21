@@ -160,11 +160,16 @@ div[class='container_c0c49a'] {
 	display: none;
 }
 
-div[class*='videoContainer'],
+
 div[style*='linear-gradient'] {
 	display: none;
 }
 
 ul[aria-label*='Billing Settings'] {
+	display: none;
+}
+
+/* Challenge promotions */
+div[class*='body__00943']:has(div > div > div[class*='promotedTag__1d868']) {
 	display: none;
 }
