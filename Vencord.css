@@ -173,3 +173,23 @@ ul[aria-label*='Billing Settings'] {
 div[class*='body__00943']:has(div > div > div[class*='promotedTag__1d868']) {
 	display: none;
 }
+
+/* Quests */
+div[data-testid='quest-bar-container'] {
+	display: none;
+}
+
+/* Nitro */
+#_r_72_ > div > div > div > div > div > aside > nav > div > ul > li:nth-child(2){
+	display: none;
+}
+
+/* #popover-portal */
+
+
+/* #app-mount > div.appAsidePanelWrapper_YRXZu0 > div > div.contents_qZv3Qq > div > div:nth-child(1) > div */
+/* .clickTrapContainer_VVADeK */
+
+.clickTrapContainer_VVADeK {
+	display: none;
+}
